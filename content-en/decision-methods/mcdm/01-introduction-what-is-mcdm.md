@@ -5,10 +5,10 @@ description: "MADM versus MODM, the decision matrix and types of criteria: the s
 translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گیری-چندشاخصه/01-مقدمه؛-تصمیم‌گیری-چندشاخصه-چیست؟
 lang: en
 tags:
-  - multi-criteria-decision-making
+  - multi_criteria_decision_making
   - MADM
-  - decision-matrix
-  - systems-analysis
+  - decision_matrix
+  - systems_analysis
 ---
 
 > [!note] From my doctoral course

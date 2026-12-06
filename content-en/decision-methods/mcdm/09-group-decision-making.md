@@ -5,10 +5,10 @@ description: "Combining several experts' judgements: Borda count, Condorcet's pa
 translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گیری-چندشاخصه/09-تصمیم‌گیری-گروهی
 lang: en
 tags:
-  - group-decision-making
-  - borda-count
-  - arrow-theorem
-  - multi-criteria-decision-making
+  - group_decision_making
+  - borda_count
+  - arrow_theorem
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

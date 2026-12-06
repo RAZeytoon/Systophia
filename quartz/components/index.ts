@@ -24,11 +24,13 @@ import LanguageSwitch from "./LanguageSwitch"
 import HubList from "./HubList"
 import RelatedNotes from "./RelatedNotes"
 import PrevNext from "./PrevNext"
+import TopBar from "./TopBar"
 
 export {
   HubList,
   RelatedNotes,
   PrevNext,
+  TopBar,
   IndexOnly,
   LanguageSwitch,
   ArticleTitle,

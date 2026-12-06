@@ -15,6 +15,12 @@ const explorer = () =>
     // ترتیب: فیلتر، مرتب‌سازی (با پیشوند عددی)، و بعد حذف پیشوند از عنوان نمایشی
     order: ["filter", "sort", "map"],
     mapFn: stripNumberPrefix,
+    // ترتیب فصل‌ها از پیشوند عددی نام فایل می‌آید (نه از عنوان نمایشی که پیشوند ندارد)
+    sortFn: (a, b) => {
+      if (!a.file && b.file) return -1
+      if (a.file && !b.file) return 1
+      return a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" })
+    },
     filterFn: (node) => {
       // exclude files with the tag "explorerexclude"
       return node.file?.frontmatter?.tags?.includes("explorerexclude") !== true
@@ -26,6 +32,9 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
   afterBody: [
+    // موبایل و تبلت: ستون راست کشوی منو شده است، پس گراف و بک‌لینک‌ها زیر نوشته می‌آیند
+    Component.MobileOnly(Component.Graph()),
+    Component.MobileOnly(Component.Backlinks()),
     Component.PrevNext(),
     Component.RelatedNotes(),
     Component.HubList(),
@@ -57,46 +66,20 @@ export const defaultContentPageLayout: PageLayout = {
     Component.TagList(),
   ],
   left: [
+    Component.TopBar({ items: [Component.Search(), Component.LanguageSwitch(), Component.Darkmode()] }),
     Component.DesktopOnly(Component.Graph()),
     Component.DesktopOnly(Component.Backlinks()),
-
-    Component.MobileOnly(Component.PageTitle()),
-    Component.MobileOnly(Component.Darkmode()),
-    Component.MobileOnly(Component.LanguageSwitch()),
   ],
-  right: [
-    Component.DesktopOnly(Component.PageTitle()),
-    Component.Search(),
-    Component.DesktopOnly(Component.Darkmode()),
-    Component.DesktopOnly(Component.LanguageSwitch()),
-    Component.DesktopOnly(explorer()),
-    Component.DesktopOnly(Component.TableOfContents()),
-
-    // موبایل و تبلت: گراف و بک‌لینک‌ها زیر نوشته (نمونه‌ی جدای گراف، با شناسه‌ی «-m»)
-    Component.MobileOnly(Component.Graph()),
-    Component.MobileOnly(Component.Backlinks()),
-  ],
+  right: [explorer(), Component.TableOfContents()],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs({ rootName: isEn ? "Home" : "خانه" }), Component.ArticleTitle(), Component.ContentMeta()],
   left: [
+    Component.TopBar({ items: [Component.Search(), Component.LanguageSwitch(), Component.Darkmode()] }),
     Component.DesktopOnly(Component.Graph()),
     Component.DesktopOnly(Component.Backlinks()),
-
-    Component.MobileOnly(Component.PageTitle()),
-    Component.MobileOnly(Component.Darkmode()),
-    Component.MobileOnly(Component.LanguageSwitch()),
   ],
-  right: [
-    Component.DesktopOnly(Component.PageTitle()),
-    Component.Search(),
-    Component.DesktopOnly(Component.Darkmode()),
-    Component.DesktopOnly(Component.LanguageSwitch()),
-    Component.DesktopOnly(explorer()),
-
-    Component.MobileOnly(Component.Graph()),
-    Component.MobileOnly(Component.Backlinks()),
-  ],
+  right: [explorer()],
 }

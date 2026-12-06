@@ -5,9 +5,9 @@ description: "When response time, reliability, emissions and risk matter besides
 translation: روش‌های-تصمیم-و-بهینه‌سازی/طراحی-شبکه‌ی-زنجیره‌ی-تأمین/04-طراحی-شبکه‌ی-چندهدفه؛-هزینه،-پایداری-و-تاب‌آوری
 lang: en
 tags:
-  - network-design
-  - multi-objective
-  - sustainable-supply-chain
+  - network_design
+  - multi_objective
+  - sustainable_supply_chain
   - resilience
   - MODM
 ---

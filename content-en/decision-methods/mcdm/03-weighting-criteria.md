@@ -6,8 +6,8 @@ translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گ
 lang: en
 tags:
   - weighting
-  - shannon-entropy
-  - multi-criteria-decision-making
+  - shannon_entropy
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

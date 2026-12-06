@@ -5,8 +5,8 @@ description: "From a lone decision to a decision against others: a short history
 translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-بازی‌ها-و-چانه‌زنی/01-نظریه-بازی‌ها؛-مقدمه-و-تاریخچه
 lang: en
 tags:
-  - game-theory
-  - decision-making
+  - game_theory
+  - decision_making
 ---
 
 > [!note] From my doctoral course

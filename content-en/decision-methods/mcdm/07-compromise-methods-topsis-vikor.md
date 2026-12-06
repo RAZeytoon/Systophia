@@ -7,7 +7,7 @@ lang: en
 tags:
   - TOPSIS
   - VIKOR
-  - multi-criteria-decision-making
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

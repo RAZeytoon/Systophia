@@ -5,9 +5,9 @@ description: "The prisoner's dilemma, Nash equilibrium, dominant strategies and 
 translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-بازی‌ها-و-چانه‌زنی/02-بازی‌های-ایستا؛-دوراهی-زندانی-و-تعادل-نش
 lang: en
 tags:
-  - game-theory
-  - nash-equilibrium
-  - prisoners-dilemma
+  - game_theory
+  - nash_equilibrium
+  - prisoners_dilemma
 ---
 
 > [!note] From my doctoral course

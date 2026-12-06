@@ -5,10 +5,10 @@ description: "When we have several products and periods: inventory, shared capac
 translation: روش‌های-تصمیم-و-بهینه‌سازی/طراحی-شبکه‌ی-زنجیره‌ی-تأمین/03-مدل-چندمحصولی-و-چنددوره‌ای-در-طراحی-شبکه
 lang: en
 tags:
-  - network-design
-  - multi-product
-  - multi-period
-  - mathematical-programming
+  - network_design
+  - multi_product
+  - multi_period
+  - mathematical_programming
 ---
 
 > [!note] From my doctoral course

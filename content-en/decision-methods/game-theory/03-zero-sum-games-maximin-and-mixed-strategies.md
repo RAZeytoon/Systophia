@@ -5,9 +5,9 @@ description: "Saddle points, maximin and minimax, von Neumann's minimax theorem 
 translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-بازی‌ها-و-چانه‌زنی/03-بازی‌های-مجموع-صفر؛-ماکسی‌مین-و-راهبرد-مختلط
 lang: en
 tags:
-  - game-theory
-  - zero-sum-games
-  - mixed-strategy
+  - game_theory
+  - zero_sum_games
+  - mixed_strategy
 ---
 
 > [!note] From my doctoral course

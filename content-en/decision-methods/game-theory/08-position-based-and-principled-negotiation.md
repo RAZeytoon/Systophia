@@ -6,9 +6,9 @@ translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-با
 lang: en
 tags:
   - negotiation
-  - principled-negotiation
+  - principled_negotiation
   - BATNA
-  - game-theory
+  - game_theory
 ---
 
 > [!note] From my doctoral course

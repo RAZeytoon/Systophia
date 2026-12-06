@@ -8,7 +8,7 @@ tags:
   - ELECTRE
   - PROMETHEE
   - outranking
-  - multi-criteria-decision-making
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

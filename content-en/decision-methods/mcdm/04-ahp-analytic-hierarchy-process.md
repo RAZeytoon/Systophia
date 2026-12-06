@@ -6,8 +6,8 @@ translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گ
 lang: en
 tags:
   - AHP
-  - pairwise-comparison
-  - multi-criteria-decision-making
+  - pairwise_comparison
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

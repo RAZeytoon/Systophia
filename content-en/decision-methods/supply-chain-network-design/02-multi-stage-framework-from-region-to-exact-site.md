@@ -5,10 +5,10 @@ description: "Decision phases of network design, the mixed-integer capacitated l
 translation: روش‌های-تصمیم-و-بهینه‌سازی/طراحی-شبکه‌ی-زنجیره‌ی-تأمین/02-چارچوب-چندمرحله‌ای-طراحی-شبکه؛-از-منطقه-تا-مکان-دقیق
 lang: en
 tags:
-  - network-design
-  - facility-location
-  - integer-programming
-  - center-of-gravity
+  - network_design
+  - facility_location
+  - integer_programming
+  - center_of_gravity
 ---
 
 > [!note] From my doctoral course

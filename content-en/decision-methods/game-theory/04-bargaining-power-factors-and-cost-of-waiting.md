@@ -7,7 +7,7 @@ lang: en
 tags:
   - bargaining
   - negotiation
-  - game-theory
+  - game_theory
 ---
 
 > [!note] From my doctoral course

@@ -5,9 +5,9 @@ description: "Network design means deciding the number, location and capacity of
 translation: روش‌های-تصمیم-و-بهینه‌سازی/طراحی-شبکه‌ی-زنجیره‌ی-تأمین/01-طراحی-شبکه‌ی-زنجیره‌ی-تأمین؛-مفهوم-و-انگیزه‌ها
 lang: en
 tags:
-  - supply-chain
-  - network-design
-  - facility-location
+  - supply_chain
+  - network_design
+  - facility_location
   - SCND
 ---
 

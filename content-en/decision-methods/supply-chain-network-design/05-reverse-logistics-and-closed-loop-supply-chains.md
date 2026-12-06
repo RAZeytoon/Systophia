@@ -5,9 +5,9 @@ description: "Designing the product-return network: collection, test and sort, r
 translation: روش‌های-تصمیم-و-بهینه‌سازی/طراحی-شبکه‌ی-زنجیره‌ی-تأمین/05-لجستیک-معکوس-و-زنجیره‌ی-حلقه‌بسته
 lang: en
 tags:
-  - reverse-logistics
-  - closed-loop-supply-chain
-  - network-design
+  - reverse_logistics
+  - closed_loop_supply_chain
+  - network_design
   - recycling
 ---
 

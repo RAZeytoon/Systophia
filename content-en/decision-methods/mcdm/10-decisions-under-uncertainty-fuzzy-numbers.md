@@ -5,9 +5,9 @@ description: "Fuzzy sets, triangular fuzzy numbers, linguistic variables, defuzz
 translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گیری-چندشاخصه/10-تصمیم‌گیری-در-شرایط-عدم-قطعیت؛-اعداد-فازی
 lang: en
 tags:
-  - fuzzy-numbers
+  - fuzzy_numbers
   - uncertainty
-  - multi-criteria-decision-making
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

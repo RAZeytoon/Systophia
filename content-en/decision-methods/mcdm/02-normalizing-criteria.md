@@ -6,7 +6,7 @@ translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گ
 lang: en
 tags:
   - normalization
-  - multi-criteria-decision-making
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

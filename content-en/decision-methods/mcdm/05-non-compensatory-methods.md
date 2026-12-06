@@ -5,8 +5,8 @@ description: "Dominance, maximin, maximax, conjunctive, disjunctive, lexicograph
 translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گیری-چندشاخصه/05-روش‌های-غیرجبرانی-در-تصمیم‌گیری-چندشاخصه
 lang: en
 tags:
-  - non-compensatory-methods
-  - multi-criteria-decision-making
+  - non_compensatory_methods
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

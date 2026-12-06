@@ -5,10 +5,10 @@ description: "Payoff tables, expected monetary value, EVPI, Bayes' rule, expecte
 translation: روش‌های-تصمیم-و-بهینه‌سازی/تصمیم‌گیری-چندشاخصه/11-تصمیم‌گیری-احتمالی؛-مطلوبیت-و-ارزش-اطلاعات
 lang: en
 tags:
-  - decision-under-risk
+  - decision_under_risk
   - EVPI
-  - utility-theory
-  - multi-criteria-decision-making
+  - utility_theory
+  - multi_criteria_decision_making
 ---
 
 > [!note] From my doctoral course

@@ -5,10 +5,10 @@ description: "Incomplete information, Harsanyi's types, Bayesian Nash equilibriu
 translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-بازی‌ها-و-چانه‌زنی/07-بازی‌های-بیزی-و-علامت‌دهی
 lang: en
 tags:
-  - game-theory
-  - bayesian-games
+  - game_theory
+  - bayesian_games
   - signaling
-  - incomplete-information
+  - incomplete_information
 ---
 
 > [!note] From my doctoral course

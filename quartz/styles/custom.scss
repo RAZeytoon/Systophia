@@ -248,44 +248,208 @@ h3.poem-title::before {
   }
 }
 
-// تبلت و موبایل: ستون‌ها زیر هم‌اند. سربرگ در یک ردیف بشکند و ستون پایین (گراف، بک‌لینک‌ها) تمام‌عرض باشد
+// --- نوار بالا و منوی کشویی (الهام‌گرفته از ساختار آموزش‌های کیلو) ---
+// نوار بالا همیشه هست. در عرض دسکتاپ ستون راست (اکسپلورر و فهرست مطالب) کنار صفحه ثابت است؛
+// در عرض تبلت و موبایل (یا وقتی صفحه زوم می‌شود) همان ستون با دکمه‌ی منوی نوار بالا کشو می‌شود.
+
+$barHeight: 3.25rem;
+
+.topbar {
+  position: fixed;
+  top: 0;
+  inset-inline: 0;
+  height: $barHeight;
+  z-index: 50;
+  background: color-mix(in srgb, var(--light) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--lightgray);
+}
+
+.topbar-inner {
+  height: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.topbar-brand {
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--dark);
+  text-decoration: none;
+  background: none;
+}
+
+.topbar-home {
+  font-size: 0.9rem;
+  color: var(--darkgray);
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid var(--lightgray);
+  background: none;
+}
+
+.topbar-controls {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  .search {
+    width: 11rem;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .search #search-icon {
+    padding: 0.2rem 0.6rem;
+  }
+
+  .darkmode,
+  .language-switch {
+    margin: 0;
+  }
+}
+
+.topbar-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+.menu-scrim {
+  display: none;
+}
+
+// اکسپلورر: صفحه‌ی جاری
+.explorer a.is-current {
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+// فهرست مطالب: بخش جاری پررنگ‌تر
+#toc-content li.in-view > a {
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+// تبلت و موبایل: ستون‌ها زیر هم‌اند و ستون راست کشو است
 @media all and (max-width: #{$fullPageWidth}) {
+  #quartz-root.page {
+    padding-top: calc(#{$barHeight} + 0.5rem);
+  }
+
   .page > #quartz-body .sidebar.left {
-    flex-wrap: wrap;
-    justify-content: space-between;
-    row-gap: 0.5rem;
+    margin: 0;
+    height: 0;
+    min-height: 0;
+    padding: 0;
   }
 
-  // ترتیب در موبایل: سربرگ، جست‌وجو، نوشته، و بعد بقیه‌ی ستون راست (گراف، بک‌لینک‌ها).
-  // display: contents باعث می‌شود فرزندان ستون راست با ستون وسط هم‌ردیف مرتب شوند.
-  .page > #quartz-body .sidebar.left {
-    order: -2;
-  }
-
-  .page > #quartz-body .sidebar.right {
-    display: contents;
-  }
-
-  .page > #quartz-body .sidebar.right > .search {
-    order: -1;
+  .page .page-header {
     margin-top: 1rem;
+  }
+
+  .topbar-home {
+    display: none;
+  }
+
+  .topbar-controls .search {
+    width: auto;
+  }
+
+  .topbar-controls .search #search-icon p {
+    display: none;
+  }
+
+  .topbar-menu-btn {
+    display: inline-flex;
+  }
+
+  // کشو: از لبه‌ی ابتدای خط (راست در فارسی، چپ در انگلیسی) باز می‌شود
+  .page > #quartz-body .sidebar.right {
+    position: fixed;
+    top: $barHeight;
+    bottom: 0;
+    inset-inline-start: 0;
+    inset-inline-end: auto;
+    width: min(22rem, 88vw);
+    margin: 0;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 1rem;
+    overflow-y: auto;
+    z-index: 60;
+    background: var(--light);
+    border-inline-end: 1px solid var(--lightgray);
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.18);
+    transform: translateX(105%);
+    transition: transform 0.25s ease;
+    visibility: hidden;
+  }
+
+  html[dir="ltr"] .page > #quartz-body .sidebar.right {
+    transform: translateX(-105%);
+  }
+
+  .page > #quartz-body .sidebar.right > * {
+    flex: none;
+    min-width: 0;
+    width: 100%;
+  }
+
+  body.menu-open .page > #quartz-body .sidebar.right {
+    transform: none;
+    visibility: visible;
+  }
+
+  body.menu-open .menu-scrim {
+    display: block;
+    position: fixed;
+    inset: $barHeight 0 0 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 55;
   }
 
   .page > #quartz-body .center {
     order: 0;
   }
-
-  .page > #quartz-body .sidebar.right > :not(.search) {
-    order: 2;
-    margin-top: 1.25rem;
-  }
-
-  .page > #quartz-body .sidebar.right > :last-child {
-    padding-bottom: 2rem;
-  }
 }
 
 @media all and (max-width: 600px) {
+  .topbar-inner {
+    gap: 0.5rem;
+    padding: 0 0.6rem;
+  }
+
+  .topbar-brand {
+    font-size: 1rem;
+  }
+
+  .topbar-controls {
+    gap: 0.3rem;
+  }
+
+  .topbar-controls .language-switch,
+  .topbar-controls .language-switch a {
+    white-space: nowrap;
+    font-size: 0.8rem;
+    padding-inline: 0.45rem;
+  }
+
   .page article > h1 {
     font-size: 1.6rem;
   }

@@ -5,10 +5,10 @@ description: "Backward induction, the ultimatum game and what experiments show, 
 translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-بازی‌ها-و-چانه‌زنی/06-اولتیماتوم،-استاکلبرگ-و-بازی‌های-ترتیبی
 lang: en
 tags:
-  - game-theory
-  - ultimatum-game
+  - game_theory
+  - ultimatum_game
   - stackelberg
-  - backward-induction
+  - backward_induction
 ---
 
 > [!note] From my doctoral course

@@ -6,9 +6,9 @@ translation: روش‌های-تصمیم-و-بهینه‌سازی/نظریه-با
 lang: en
 tags:
   - bargaining
-  - nash-bargaining-solution
+  - nash_bargaining_solution
   - rubinstein
-  - game-theory
+  - game_theory
 ---
 
 > [!note] From my doctoral course
