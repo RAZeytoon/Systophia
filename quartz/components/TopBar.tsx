@@ -23,6 +23,7 @@ export default ((opts?: Partial<Options>) => {
       <div class="topbar" role="banner">
         <div class="topbar-inner">
           <a class="topbar-brand" href={root}>
+            <img class="site-logo" src={`${root}/static/logo.svg`} alt="" width="28" height="28" />
             {cfg.pageTitle}
           </a>
           <a class="topbar-home" href={root}>
