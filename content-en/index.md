@@ -56,5 +56,6 @@ A structured course, from the definition of a system to gathering and validating
 - [[macro-systems/index|Macro systems]]: culture, values and laws as the setting of smaller systems.
 - [[decision-methods/index|Decision and optimisation methods]]: multi-attribute decision making, game theory and bargaining, and supply chain network design, from my doctoral courses.
 - [[foundations-of-knowledge/index|Foundations of knowledge]]: epistemology, logic and the classification of the sciences.
+- [[business-analysis/index|Business analysis]]: the Haji-oriented firm, corporate governance and business archetypes.
 - [[lipstick-on-a-pig/index|Lipstick on a Pig]]: cosmetic repair versus structural change, with notes on three books.
 - [[essays/index|Practice essays]]: shorter, more personal pieces.
