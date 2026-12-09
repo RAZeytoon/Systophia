@@ -70,7 +70,7 @@ export const defaultContentPageLayout: PageLayout = {
     Component.DesktopOnly(Component.Graph()),
     Component.DesktopOnly(Component.Backlinks()),
   ],
-  right: [explorer(), Component.TableOfContents()],
+  right: [Component.TableOfContents(), explorer()],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
