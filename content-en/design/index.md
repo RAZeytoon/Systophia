@@ -26,6 +26,9 @@ The pieces in this section are of two kinds: general views on what good design i
 - [[foundations/defining-a-system-exercise|A practical exercise in defining a system]]: defining a system step by step, through an exercise.
 - [[foundations/use-case-modelling|Modelling requirements with use cases]]: use cases, for writing needs in a language everyone understands.
 - [[foundations/srs-structure|The structure of a requirements document (SRS)]]: the structure of the requirements document.
+- [[design/object-oriented|Object-oriented thinking]]: objects, the four pillars, and where an object-oriented view misleads.
+- [[foundations/ucd-and-uml|User-centred design and UML]]: designing from the user's side, and a shared language in UML.
+- [[foundations/classifying-systems-and-kiss|Classifying systems in design, and the KISS principle]]: kinds of system and keeping the design simple.
 
 #systems_design #process_design #automation
 

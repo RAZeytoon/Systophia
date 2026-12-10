@@ -39,4 +39,8 @@ Systems analysis begins with a question: what can be known, and by what method? 
 - [[foundations-of-knowledge/philosophical-naturalism|Philosophical naturalism]]
 - [[foundations-of-knowledge/reason-and-revelation|Reason and revelation]]
 
+## Knower and known
+
+- [[foundations-of-knowledge/subject-and-object|Subject and object]]
+
 Related: [[analysis/index|Analysis and systems analysis]] and [[business-analysis/index|Business analysis]].

@@ -47,7 +47,7 @@ A structured course, from the definition of a system to gathering and validating
 ## Browse by theme
 
 - [[system/index|System]]: the concept itself, its three components, and why a systems view became necessary.
-- [[foundations/index|Foundations of systems analysis]]: the full twenty-lesson course above.
+- [[foundations/index|Foundations of systems analysis]]: the full thirty-three-lesson course, from definitions to cognition, complexity, dynamics and design.
 - [[analysis/index|Analysis and systems analysis]]: DIKW, theory first or data first, Q-Analysis, and whether analysis destroys wholes.
 - [[design/index|Design and systems design]]: the order of actions before technology, and [[design/automating-a-bad-smell|automating a bad smell]].
 - [[complexity/index|Complex systems and complexity]]: seeing hidden structure.
