@@ -20,6 +20,8 @@ The pieces in this section are of two kinds: general views on what good design i
 - [[design/automating-a-bad-smell|Automating a bad smell]]: why automation on a faulty process only makes the error faster; with the story of two toilets.
 - [[lipstick-on-a-pig/timeless-way-of-building-alexander/book-profile-alexander|The Timeless Way of Building: book profile and conceptual summary]]: Christopher Alexander and the "quality without a name"; living design versus built appearance (the full book notes sit under the [[lipstick-on-a-pig/index|Lipstick on a Pig]] hub).
 
+- [[design/system-design-series/index|System design sessions]]: my reading of Mr. Yaser's system-design session series in twelve notes: structure, function, the how, abstraction, decomposition and composition, institutions, assessment, complexity and metaphor.
+
 ## Tools
 
 - [[foundations/sdlc|The systems development life cycle (SDLC)]]: the path of a system from idea to maintenance.
